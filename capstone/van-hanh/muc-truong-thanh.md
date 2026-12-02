@@ -4,11 +4,11 @@
 
 | Chiều | Điểm (1–5) | Bằng chứng (đường dẫn file) | Bước tiếp theo |
 |---|---|---|---|
-| Vai trò | … | … | … |
-| Cơ quan và quyết định | … | … | … |
-| Chính sách và tiêu chuẩn | … | … | … |
+| Vai trò | 2 | Repo Ngày 2 (K5-L3-Track5-DAY02-TapDoanBaChan-GovernanceCouncil): `capstone/van-hanh/raci.md` và `ngay-02/lab-hoi-dong.md` (RACI 8 quyết định, mỗi dòng một A; owner, steward, custodian cho dữ liệu chuyến đi) | Ghi owner, steward, custodian cho mọi bảng dùng chung, trước Ngày 3 |
+| Cơ quan và quyết định | 2 | Repo Ngày 2 (K5-L3-Track5-DAY02-TapDoanBaChan-GovernanceCouncil): `capstone/van-hanh/so-do-governance.md` và `capstone/quyet-dinh/0002-sms-khuyen-mai-theo-tuyen.md` (bốn tầng, nhịp họp, tín hiệu leo thang; biên bản ghi theo đó, quy chế vẫn là dự thảo) | Đưa quy chế 4 tầng cho ban chỉ đạo ban hành |
+| Chính sách và tiêu chuẩn | 2 | Repo Ngày 2 (K5-L3-Track5-DAY02-TapDoanBaChan-GovernanceCouncil): `capstone/chinh-sach/chinh-sach-su-dung-du-lieu-chuyen-di.md` và `capstone/chinh-sach/tieu-chuan-so-dien-thoai.md` (có người duyệt, người thi hành, chỉ số đo; mới là bản nháp, chưa ban hành) | Hội đồng duyệt và ban chỉ đạo ban hành; sau đó đo tuân thủ để lên mức 3 |
 | Metadata và glossary | 4 | `capstone/catalog/README.md`, `capstone/thuat-ngu.md`, `capstone/catalog/lineage-doanh-thu-theo-kenh.md`, `capstone/catalog/lineage-tu-dong.md` (đã so với bản vẽ tay), `capstone/catalog/golden-record-tai-xe.md`, `capstone/catalog/hop-dong-chuyen-di.md` (ngưỡng là con số, báo trước 14 ngày), `capstone/van-hanh/charter-v0.md` (luồng duyệt thuật ngữ, nhịp rà lại) | Lên mức 5: đo số lượt dùng catalog và kiểm hợp đồng `chuyen_di` tự động mỗi đêm |
-| Chất lượng dữ liệu | … | … | … |
-| Bảo vệ dữ liệu cá nhân | … | … | … |
+| Chất lượng dữ liệu | 1 | Repo Ngày 2 (K5-L3-Track5-DAY02-TapDoanBaChan-GovernanceCouncil): Biết 7% số điện thoại sai định dạng, nhưng chưa có quy tắc có ngưỡng và người đọc định kỳ | Ban hành quy tắc: số sai định dạng dưới 1% mỗi tuần, steward báo con số ở họp hội đồng |
+| Bảo vệ dữ liệu cá nhân | 2 | Repo Ngày 2 (K5-L3-Track5-DAY02-TapDoanBaChan-GovernanceCouncil): `capstone/quyet-dinh/0003-chia-se-doi-tac-bao-hiem.md` (có DPO, căn cứ pháp lý trích điều khoản; chưa có hồ sơ đánh giá tác động) | DPO lập hồ sơ đánh giá tác động theo Điều 21 cho Phần A trước 14/12/2026 |
 
-Chiều nhóm muốn nâng trước khi hết khóa, và vì sao: …
+Chiều nhóm muốn nâng trước khi hết khóa, và vì sao: **Chính sách và tiêu chuẩn**, từ 2 lên 3 (giữ như Ngày 2). Nhóm học từ ca Equifax: chính sách có trên giấy nhưng thiếu tiêu chuẩn và không ai xác nhận đã thực thi. Hai bản nháp trong `capstone/chinh-sach/` của repo Ngày 2 đã ghi người duyệt, người thi hành và chỉ số đo; để lên mức 3, chúng phải được ban hành và có ít nhất một kỳ đo tuân thủ thật. Riêng Metadata và glossary đã tăng từ 1 (Ngày 2) lên 4 nhờ catalog, glossary, lineage, golden record và hợp đồng trong repo này.
