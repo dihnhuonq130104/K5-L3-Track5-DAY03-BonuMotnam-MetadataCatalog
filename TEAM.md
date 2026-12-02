@@ -12,7 +12,7 @@
 | 1 | dihnhuonq130104 | Đinh Thị Hường | 2A202603569 | Kỹ thuật | Chạy pipeline, tìm lỗi dữ liệu kênh doi_tac, câu hỏi kỹ thuật 1 và 3, file phân công, dẫn Ca 2, trình bày demo |
 | 2 | NguyenQuangDunghe161764 | Nguyễn Quang Dũng | 2A202604031 | Kỹ thuật | Chạy `lineage.py --tac-dong thanh_toan` và `lineage.py --ghi`, đọc ba định nghĩa "chuyến hoàn thành" trong `phan-tich/`, câu hỏi kỹ thuật 2 và 4, đối chiếu lineage tự động với lineage vẽ tay, hỗ trợ Ca 2 |
 | 3 | Thuydesign | Nguyễn Thị Thanh Thúy | 2A202603523 | Nghiệp vụ | Viết thuật ngữ "Chuyến hoàn thành", "Doanh thu theo kênh", "Chuyến đã thu tiền" và chọn người duyệt; mở rộng glossary lên 10 thuật ngữ; mục Glossary & catalog trong charter; phản biện Ca 2 |
-| 4 | | | | | |
+| 4 | laminh-h | Hoàng Lam Minh | 2A202603566 | Nghiệp vụ | Catalog 11 bộ dữ liệu (owner, steward, custodian, dữ liệu cá nhân, CDE), lineage vẽ tay và phân tích tác động doanh thu theo kênh, dòng Metadata trong bảng trưởng thành, trình bày Ca 2 |
 | 5 | | | | | |
 
 ## Vai trong ba ca
@@ -22,7 +22,7 @@ Vai đổi sau mỗi ca: **dẫn** (giữ nhịp, giữ câu hỏi), **ghi** (đ
 | Ca | Dẫn | Ghi | Trình bày | Phản biện |
 |---|---|---|---|---|
 | Ca 1 · PHE | | | | |
-| Ca 2 · Citigroup (nhóm chọn ca này theo hướng dẫn lab coach) | dihnhuonq130104 | | | Thuydesign |
+| Ca 2 · Citigroup (nhóm chọn ca này theo hướng dẫn lab coach) | dihnhuonq130104 | | laminh-h | Thuydesign |
 | Ca 3 · Target Canada | | | | |
 
 ## INDIVIDUAL
@@ -55,3 +55,8 @@ Fork của bài lab hiển thị công khai. Dùng tên GitHub và để trống
 
 - **Phần tôi đã đóng góp:** Phụ trách thuật ngữ trong mảng nghiệp vụ của Lab 3: viết "Chuyến hoàn thành" và "Doanh thu theo kênh" đủ sự kiện, khoảng thời gian, hệ thống nguồn và cái gì không tính, tách thêm "Chuyến đã thu tiền" để giải thích vì sao Tài chính ra 4.894 còn Vận hành ra 5.083, và chọn Chủ tịch hội đồng dữ liệu ký cho thuật ngữ dùng chung nhiều khối. Mở rộng `capstone/thuat-ngu.md` lên 10 thuật ngữ và điền mục Glossary & catalog trong `charter-v0.md`. Phản biện trong thảo luận Ca 2 · Citigroup.
 - **Điều tôi học được:** Một định nghĩa chỉ dùng được khi nói rõ tính theo mốc nào và trong bao lâu: cùng là "chuyến hoàn thành" nhưng đếm lúc tài xế bấm kết thúc, lúc thanh toán thành công hay lúc đặt không bị hủy sẽ ra ba con số khác nhau. Người duyệt phải là một chức danh ở đúng tầng, vì thuật ngữ dùng chung nhiều khối mà để một khối tự ký thì các khối khác không bị ràng buộc.
+
+### @laminh-h
+
+- **Phần tôi đã đóng góp:** Phụ trách catalog và lineage trong mảng nghiệp vụ của Lab 3: điền đủ 11 dòng `capstone/catalog/README.md` với owner là chức danh nghiệp vụ, steward, custodian (Data Engineering), cột dữ liệu cá nhân và CDE; vẽ lineage tay của doanh thu theo kênh, đánh dấu các bước làm đổi con số (01, 02, 03, 05) và ai phải được báo, viết phân tích tác động khi `thanh_toan` đổi. Cập nhật dòng Metadata và glossary trong `muc-truong-thanh.md` kèm đường dẫn bằng chứng. Trình bày thay nhóm trong Ca 2 · Citigroup.
+- **Điều tôi học được:** Owner phải là người chịu trách nhiệm về ý nghĩa con số, không phải đội vận hành hệ thống: Data Engineering chạy cả năm bước SQL nhưng chỉ là custodian. Lineage vẽ tay cho thấy bước gộp sự kiện thành chuyến nằm ngoài SQL mà công cụ không thấy, và giúp chỉ ngay ai phải được báo khi một bước như `02_stg_thanh_toan` thay đổi.
