@@ -2,10 +2,10 @@
 
 > Ví dụ hư cấu ở CaseCo. Hợp đồng giữa bên tạo dữ liệu và các bên dùng. Thay đổi hợp đồng là một quyết định: ghi vào `capstone/quyet-dinh/`.
 
-**Bên tạo (owner):** 
+**Bên tạo (owner):** Trưởng khối Vận hành
 **Custodian:** Data Engineering
-**Phiên bản:** 
-**Ngày hiệu lực:** 
+**Phiên bản:** 1.0
+**Ngày hiệu lực:** 2026-12-02
 
 ## Schema và ý nghĩa
 
@@ -19,25 +19,26 @@
 | trang_thai | văn bản | Có | hoan_thanh hoặc huy |
 | dat_luc | thời điểm | Có | Lúc khách đặt, giờ Việt Nam |
 | ket_thuc_luc | thời điểm | | Lúc tài xế bấm kết thúc chuyến |
-| gia_cuoc_vnd | số nguyên | | |
+| gia_cuoc_vnd | số nguyên | | Giá cước của chuyến, đơn vị VND (đồng, không phải nghìn đồng); trống nếu chuyến hủy |
 
 ## Chất lượng
 
 | Quy tắc | Ngưỡng | Đo bằng |
 | --- | --- | --- |
-| | | |
+| Đơn vị tiền của mọi thanh toán là VND | 100% | Truy vấn đếm mỗi ngày |
+| gia_cuoc_vnd không âm | 100% | Truy vấn đếm mỗi ngày |
 
 ## Thay đổi
 
-**Báo trước (ngày):** 
+**Báo trước (ngày):** 14
 **Báo qua:** 
-**Ai duyệt thay đổi:** 
+**Ai duyệt thay đổi:** Tổng giám đốc
 
 ## Bên dùng
 
 | Bên dùng | Dùng vào việc gì | Người nhận thông báo |
 | --- | --- | --- |
-| Khối Tài chính | | |
-| Khối Vận hành | | |
-| Marketing | | |
-| Nhóm Phân tích kinh doanh | | |
+| Khối Tài chính | Đối soát doanh thu và lập báo cáo tài chính | Trưởng khối Tài chính |
+| Khối Vận hành | Theo dõi số chuyến hoàn thành và chất lượng dịch vụ | Trưởng khối Vận hành |
+| Marketing | Chia ngân sách theo doanh thu từng kênh | Trưởng Marketing |
+| Nhóm Phân tích kinh doanh | Dựng dashboard doanh thu theo kênh | Trưởng nhóm Phân tích kinh doanh |
