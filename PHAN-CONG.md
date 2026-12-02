@@ -23,15 +23,15 @@
 | 12:39 | Xuất file từ trang lab, E chấm, chạy `py -m labkit`, push |
 | 12:45 | Demo ~2 phút (A trình bày) |
 
-## Vai trong ba ca (4 vai, người thứ 5 hỗ trợ đọc hồ sơ/handout)
+## Ca thảo luận: nhóm chọn Ca 2 · Citigroup (theo hướng dẫn lab coach, chỉ làm 1 ca)
 
-| Ca | Dẫn | Ghi | Trình bày | Phản biện | Hỗ trợ |
-|---|---|---|---|---|---|
-| Ca 1 · PHE | A | B | C | D | E |
-| Ca 2 · Citigroup | E | A | B | C | D |
-| Ca 3 · Target Canada | D | E | A | B | C |
-
-Người ghi điền file `ngay-03/ca-*.md` tương ứng.
+| Vai | Người | Việc |
+|---|---|---|
+| Dẫn | A | Giữ nhịp, giữ câu hỏi |
+| Ghi | E | Điền `ngay-03/ca-2-lineage.md` |
+| Trình bày | D | Nói thay nhóm |
+| Phản biện | C | Tìm chỗ yếu trong lập luận |
+| Hỗ trợ | B | Tra hồ sơ `docs/ho-so-ca/citigroup-lineage.md`, handout 04, kết quả lineage của lab |
 
 ## Việc cá nhân (ai cũng làm)
 
