@@ -11,7 +11,7 @@
 |---:|---|---|---|---|---|
 | 1 | dihnhuonq130104 | Đinh Thị Hường | 2A202603569 | Kỹ thuật | Chạy pipeline, tìm lỗi dữ liệu kênh doi_tac, câu hỏi kỹ thuật 1 và 3, file phân công, dẫn Ca 2, trình bày demo |
 | 2 | NguyenQuangDunghe161764 | Nguyễn Quang Dũng | 2A202604031 | Kỹ thuật | Chạy `lineage.py --tac-dong thanh_toan` và `lineage.py --ghi`, đọc ba định nghĩa "chuyến hoàn thành" trong `phan-tich/`, câu hỏi kỹ thuật 2 và 4, đối chiếu lineage tự động với lineage vẽ tay, hỗ trợ Ca 2 |
-| 3 | | | | | |
+| 3 | Thuydesign | Nguyễn Thị Thanh Thúy | 2A202603523 | Nghiệp vụ | Viết thuật ngữ "Chuyến hoàn thành", "Doanh thu theo kênh", "Chuyến đã thu tiền" và chọn người duyệt; mở rộng glossary lên 10 thuật ngữ; mục Glossary & catalog trong charter; phản biện Ca 2 |
 | 4 | | | | | |
 | 5 | | | | | |
 
@@ -22,7 +22,7 @@ Vai đổi sau mỗi ca: **dẫn** (giữ nhịp, giữ câu hỏi), **ghi** (đ
 | Ca | Dẫn | Ghi | Trình bày | Phản biện |
 |---|---|---|---|---|
 | Ca 1 · PHE | | | | |
-| Ca 2 · Citigroup (nhóm chọn ca này theo hướng dẫn lab coach) | dihnhuonq130104 | | | |
+| Ca 2 · Citigroup (nhóm chọn ca này theo hướng dẫn lab coach) | dihnhuonq130104 | | | Thuydesign |
 | Ca 3 · Target Canada | | | | |
 
 ## INDIVIDUAL
@@ -50,3 +50,8 @@ Fork của bài lab hiển thị công khai. Dùng tên GitHub và để trống
 
 - **Phần tôi đã đóng góp:** Phụ trách lineage tự động trong mảng kỹ thuật của Lab 3: chạy `python3 scripts/lineage.py --tac-dong thanh_toan` để xác định bốn bộ dữ liệu phía sau bị ảnh hưởng khi `thanh_toan` đổi (`stg_thanh_toan`, `doanh_thu_theo_kenh`, `dashboard_doanh_thu`, `phan_bo_ngan_sach`), sinh `lineage-tu-dong.md` bằng `--ghi` và so với lineage vẽ tay. Đọc ba truy vấn trong `du-lieu/sql/phan-tich/` để giải thích vì sao Vận hành, Tài chính và Marketing ra ba con số 5.083, 4.894 và 5.247 cho cùng "chuyến hoàn thành". Hỗ trợ tra hồ sơ ca và handout trong thảo luận Ca 2 · Citigroup.
 - **Điều tôi học được:** Lineage tự động chỉ thấy những gì nằm trong SQL: cạnh `su_kien_ung_dung → chuyen_di` do ứng dụng gộp sự kiện thành chuyến nên công cụ bỏ sót, vì vậy vẫn cần người vẽ tay và đối chiếu. Ba con số "chuyến hoàn thành" khác nhau không phải vì ai nhập sai mà vì mỗi khối dùng một sự kiện, một nguồn và một cửa sổ thời gian khác nhau, nên một thuật ngữ phải có đủ ba thành phần đó.
+
+### @Thuydesign
+
+- **Phần tôi đã đóng góp:** Phụ trách thuật ngữ trong mảng nghiệp vụ của Lab 3: viết "Chuyến hoàn thành" và "Doanh thu theo kênh" đủ sự kiện, khoảng thời gian, hệ thống nguồn và cái gì không tính, tách thêm "Chuyến đã thu tiền" để giải thích vì sao Tài chính ra 4.894 còn Vận hành ra 5.083, và chọn Chủ tịch hội đồng dữ liệu ký cho thuật ngữ dùng chung nhiều khối. Mở rộng `capstone/thuat-ngu.md` lên 10 thuật ngữ và điền mục Glossary & catalog trong `charter-v0.md`. Phản biện trong thảo luận Ca 2 · Citigroup.
+- **Điều tôi học được:** Một định nghĩa chỉ dùng được khi nói rõ tính theo mốc nào và trong bao lâu: cùng là "chuyến hoàn thành" nhưng đếm lúc tài xế bấm kết thúc, lúc thanh toán thành công hay lúc đặt không bị hủy sẽ ra ba con số khác nhau. Người duyệt phải là một chức danh ở đúng tầng, vì thuật ngữ dùng chung nhiều khối mà để một khối tự ký thì các khối khác không bị ràng buộc.
