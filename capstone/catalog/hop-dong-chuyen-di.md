@@ -31,7 +31,7 @@
 ## Thay đổi
 
 **Báo trước (ngày):** 14
-**Báo qua:** 
+**Báo qua:** Email tới người nhận thông báo của các bên dùng và kênh chat thay đổi dữ liệu của CaseCo
 **Ai duyệt thay đổi:** Tổng giám đốc
 
 ## Bên dùng

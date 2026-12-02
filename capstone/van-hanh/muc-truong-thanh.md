@@ -7,7 +7,7 @@
 | Vai trò | … | … | … |
 | Cơ quan và quyết định | … | … | … |
 | Chính sách và tiêu chuẩn | … | … | … |
-| Metadata và glossary | 3 | `capstone/catalog/README.md` (11 dòng, owner nghiệp vụ, mô tả, dữ liệu cá nhân), `capstone/thuat-ngu.md` (10 thuật ngữ có sự kiện, khoảng thời gian, steward, người duyệt), `capstone/catalog/lineage-doanh-thu-theo-kenh.md` (lineage vẽ tay) | Hoàn thành golden record tài xế và bổ sung "Báo qua" trong hợp đồng để lên mức 4; đã có `capstone/catalog/lineage-tu-dong.md` so với bản vẽ tay và luồng duyệt trong `capstone/van-hanh/charter-v0.md` |
+| Metadata và glossary | 4 | `capstone/catalog/README.md`, `capstone/thuat-ngu.md`, `capstone/catalog/lineage-doanh-thu-theo-kenh.md`, `capstone/catalog/lineage-tu-dong.md` (đã so với bản vẽ tay), `capstone/catalog/golden-record-tai-xe.md`, `capstone/catalog/hop-dong-chuyen-di.md` (ngưỡng là con số, báo trước 14 ngày), `capstone/van-hanh/charter-v0.md` (luồng duyệt thuật ngữ, nhịp rà lại) | Lên mức 5: đo số lượt dùng catalog và kiểm hợp đồng `chuyen_di` tự động mỗi đêm |
 | Chất lượng dữ liệu | … | … | … |
 | Bảo vệ dữ liệu cá nhân | … | … | … |
 
