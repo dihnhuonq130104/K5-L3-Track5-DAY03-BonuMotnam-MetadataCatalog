@@ -10,7 +10,7 @@
 | STT | Tên GitHub | Họ và tên (bản riêng) | MSSV (bản riêng) | Mảng trong lab | Phần việc phụ trách |
 |---:|---|---|---|---|---|
 | 1 | dihnhuonq130104 | Đinh Thị Hường | 2A202603569 | Kỹ thuật | Chạy pipeline, tìm lỗi dữ liệu kênh doi_tac, câu hỏi kỹ thuật 1 và 3, file phân công, dẫn Ca 2, trình bày demo |
-| 2 | | | | | |
+| 2 | NguyenQuangDunghe161764 | Nguyễn Quang Dũng | 2A202604031 | Kỹ thuật | Chạy `lineage.py --tac-dong thanh_toan` và `lineage.py --ghi`, đọc ba định nghĩa "chuyến hoàn thành" trong `phan-tich/`, câu hỏi kỹ thuật 2 và 4, đối chiếu lineage tự động với lineage vẽ tay, hỗ trợ Ca 2 |
 | 3 | | | | | |
 | 4 | | | | | |
 | 5 | | | | | |
@@ -40,3 +40,13 @@ Fork của bài lab hiển thị công khai. Dùng tên GitHub và để trống
 
 - **Phần tôi đã đóng góp:** Phụ trách mảng kỹ thuật trong Lab 3: chạy `tao_du_lieu.py` và `chay_pipeline.py`, đọc dashboard doanh thu theo tuần và chỉ ra hai kênh có tuần giảm khoảng 18% (doanh_nghiep tuần 16/11, doi_tac tuần 23/11). Truy ngược từ `dashboard_doanh_thu` về `thanh_toan` và tìm ra 67 thanh toán của đối tác HK02 ghi đơn vị `nghin_VND` không được quy đổi ở bước `02_stg_thanh_toan.sql` và `03_doanh_thu_theo_kenh.sql`, nên mức giảm của doi_tac là lỗi dữ liệu, còn doanh_nghiep là dao động thật. Viết file phân công `PHAN-CONG.md`, trả lời bốn câu kỹ thuật trong `ngay-03/lab-catalog.md`, dẫn thảo luận Ca 2 · Citigroup và trình bày demo.
 - **Điều tôi học được:** Một con số "giảm" trên dashboard chưa chắc là thị trường thật; phải có lineage mới truy được con số đi qua những bước nào và bước nào làm nó đổi. Lỗi đơn vị tiền chỉ lộ ra khi đặt số chuyến cạnh doanh thu và xem doanh thu mỗi chuyến, và nếu bảng `thanh_toan` có hợp đồng dữ liệu ghi rõ đơn vị cùng số ngày báo trước thì lỗi đã bị chặn trước khi tới dashboard.
+
+### @NguyenQuangDunghe161764
+
+- **Phần tôi đã đóng góp:** Phụ trách lineage tự động trong mảng kỹ thuật của Lab 3: chạy `python3 scripts/lineage.py --tac-dong thanh_toan` để xác định bốn bộ dữ liệu phía sau bị ảnh hưởng khi `thanh_toan` đổi (`stg_thanh_toan`, `doanh_thu_theo_kenh`, `dashboard_doanh_thu`, `phan_bo_ngan_sach`), sinh `lineage-tu-dong.md` bằng `--ghi` và so với lineage vẽ tay. Đọc ba truy vấn trong `du-lieu/sql/phan-tich/` để giải thích vì sao Vận hành, Tài chính và Marketing ra ba con số 5.083, 4.894 và 5.247 cho cùng "chuyến hoàn thành". Hỗ trợ tra hồ sơ ca và handout trong thảo luận Ca 2 · Citigroup.
+- **Điều tôi học được:** Lineage tự động chỉ thấy những gì nằm trong SQL: cạnh `su_kien_ung_dung → chuyen_di` do ứng dụng gộp sự kiện thành chuyến nên công cụ bỏ sót, vì vậy vẫn cần người vẽ tay và đối chiếu. Ba con số "chuyến hoàn thành" khác nhau không phải vì ai nhập sai mà vì mỗi khối dùng một sự kiện, một nguồn và một cửa sổ thời gian khác nhau, nên một thuật ngữ phải có đủ ba thành phần đó.
+
+### @NguyenQuangDunghe161764
+
+- **Phần tôi đã đóng góp:** Phụ trách lineage tự động trong mảng kỹ thuật của Lab 3: chạy `python3 scripts/lineage.py --tac-dong thanh_toan` để xác định bốn bộ dữ liệu phía sau bị ảnh hưởng khi `thanh_toan` đổi (`stg_thanh_toan`, `doanh_thu_theo_kenh`, `dashboard_doanh_thu`, `phan_bo_ngan_sach`), sinh `lineage-tu-dong.md` bằng `--ghi` và so với lineage vẽ tay. Đọc ba truy vấn trong `du-lieu/sql/phan-tich/` để giải thích vì sao Vận hành, Tài chính và Marketing ra ba con số 5.083, 4.894 và 5.247 cho cùng "chuyến hoàn thành". Hỗ trợ tra hồ sơ ca và handout trong thảo luận Ca 2 · Citigroup.
+- **Điều tôi học được:** Lineage tự động chỉ thấy những gì nằm trong SQL: cạnh `su_kien_ung_dung → chuyen_di` do ứng dụng gộp sự kiện thành chuyến nên công cụ bỏ sót, vì vậy vẫn cần người vẽ tay và đối chiếu. Ba con số "chuyến hoàn thành" khác nhau không phải vì ai nhập sai mà vì mỗi khối dùng một sự kiện, một nguồn và một cửa sổ thời gian khác nhau, nên một thuật ngữ phải có đủ ba thành phần đó.

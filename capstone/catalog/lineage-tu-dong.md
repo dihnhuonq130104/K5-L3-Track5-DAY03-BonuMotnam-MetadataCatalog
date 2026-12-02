@@ -29,4 +29,6 @@ flowchart LR
 
 > Ghi ít nhất một khác biệt giữa sơ đồ này và sơ đồ vẽ tay, và vì sao công cụ không thấy (hoặc vì sao nhóm vẽ sai). Có thể ghi ở đây hoặc ở mục cuối của `lineage-doanh-thu-theo-kenh.md`.
 
--
+- Cạnh `su_kien_ung_dung --> chuyen_di` có trong lineage vẽ tay nhưng không có ở đây: ứng dụng đặt xe gộp các sự kiện đặt, nhận, kết thúc thành một dòng mỗi chuyến bên ngoài `du-lieu/sql/`, nên `lineage.py` (chỉ đọc SQL) không thấy bước này.
+- Công cụ cũng không thấy hai bước ngoài SQL khác: đối tác HK02 gửi số tiền theo đơn vị `nghin_VND` vào hệ thống thanh toán (nguồn của lỗi tuần 23/11), và Marketing đọc `phan_bo_ngan_sach` để ra quyết định ngân sách thật.
+
